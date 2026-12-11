@@ -3,6 +3,7 @@ int main()
 {
 	printf("This is library management system");
 	printf("book registration");
+	printf("Search book Funtinality");
 	return 0;
 }
 
